@@ -1,0 +1,11 @@
+question,optionA,optionB,optionC,optionD,answer
+Which method converts a string to lowercase?,toLower(),lower(),tolowercase(),downcase(),B
+Which method is used to add an element to a list?,add(),append(),insert(),push(),B
+Which keyword is used to inherit a class in Python?,this,extends,inherit,class,C
+Which module is used to generate random numbers?,math,random,time,os,B
+Which symbol is used for string concatenation?,+,.,*,&,A
+What is the output of len("Python")?,5,6,7,Error,B
+Which method removes the last element of a list?,remove(),pop(),delete(),discard(),B
+Which special method is the constructor in Python?,__main__(),__init__(),__class__(),__start__(),B
+Which operator is used to check membership?,in,within,has,==,A
+Which statement is used to include external modules?,include,require,import,using,C

@@ -1,0 +1,11 @@
+question,optionA,optionB,optionC,optionD,answer
+Which keyword is used to start a conditional statement?,when,if,cond,switch,B
+Which loop is used to iterate over a sequence?,repeat,while,for,loop,C
+Which keyword is used to exit a loop?,exit,stop,break,quit,C
+What will print(range(3)) output?,[0,1,2],[1,2,3],range(3),Error,C
+What is the output of 5%2?,2,1,0,Error,B
+Which keyword is used for exception handling?,try,catch,except,finally,A
+Which keyword skips the current iteration in a loop?,continue,skip,pass,next,A
+Which function is used to read user input?,scan(),get(),read(),input(),D
+Which keyword defines an anonymous function?,def,class,lambda,func,C
+What is the default return value of a Python function if no return is specified?,0,None,False,Error,B

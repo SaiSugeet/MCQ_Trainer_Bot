@@ -1,0 +1,11 @@
+question,optionA,optionB,optionC,optionD,answer
+Which keyword is used to define a function in Python?,func,function,def,lambda,C
+What is the correct file extension for Python files?,.pt,.py,.pyt,.python,B
+Which symbol is used for comments in Python?,//,<!--,#,%,C
+Which of these is a valid variable name?,2value,value2,@name,class,B
+What is the output of type(10)?,<class 'str'>,<class 'int'>,<class 'float'>,<class 'bool'>,B
+Which function gives the length of a list?,size(),count(),len(),length(),C
+Which of these data types is immutable?,List,Tuple,Set,Dictionary,B
+Which operator is used for exponentiation?,^,**,%,//,B
+What is the output of bool(0)?,True,False,0,Error,B
+Which keyword is used to create a class?,object,def,class,function,C
